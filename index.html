@@ -170,6 +170,36 @@ table{display:block;max-width:100%;overflow-x:auto}
 .instagram-fallback[hidden]{display:none}
 @media(max-width:430px){.instagram-embed-wrap{margin-top:22px}.instagram-status{font-size:.94rem}}
 
+/* Ícones de redes sociais do cliente */
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.social-links{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.social-links[hidden],[data-social-wrap][hidden]{display:none!important}
+.social-link{display:inline-grid;place-items:center;width:40px;height:40px;border-radius:50%;text-decoration:none;transition:transform .2s ease,background .2s ease,color .2s ease}
+.social-link svg{width:21px;height:21px;display:block}
+.social-link:hover{transform:translateY(-1px)}
+.social-top{flex:0 0 auto}
+.social-top .social-link,.social-menu .social-link{color:var(--forest);background:#e7efe8;border:1px solid var(--line)}
+.social-top .social-link:hover,.social-menu .social-link:hover{background:var(--forest);color:#fff}
+.social-menu{display:none}
+.contact-social{margin-top:26px;display:grid;gap:10px}
+.contact-social>strong{color:#fff}
+.social-contact .social-link{background:rgba(255,255,255,.16);color:#fff;border:1px solid rgba(255,255,255,.42)}
+.social-contact .social-link:hover{background:#fff;color:var(--forest)}
+.footer-social{margin:20px 0;display:grid;gap:10px}
+.footer-social>strong{color:#fff}
+.social-footer .social-link{background:rgba(255,255,255,.1);color:#ffd9a8;border:1px solid rgba(255,255,255,.24)}
+.social-footer .social-link:hover{background:#ffd9a8;color:var(--forest2)}
+@media(max-width:1050px){
+ .social-top{display:none}
+ .social-menu{display:flex;padding:12px 10px 4px;border-top:1px solid var(--line);margin-top:6px}
+ .social-menu .social-link{width:44px;height:44px}
+}
+@media(max-width:760px){
+ .contact-social{margin-top:22px}
+ .social-contact .social-link,.social-footer .social-link{width:44px;height:44px}
+ .footer-social{margin:18px 0}
+}
+
 </style>
 </head>
 <body>
@@ -181,7 +211,9 @@ table{display:block;max-width:100%;overflow-x:auto}
     <a href="#servicos">Serviços</a><a href="#pocos">Conheça Poços</a><a href="#historia">História</a>
     <a href="#pontos">Pontos turísticos</a><a href="#guias">Guias</a><a href="#restaurantes">Restaurantes</a>
     <a href="#roteiros">Roteiros</a><a href="#jornal">Jornal Turístico</a><a href="#entrevistas">Entrevistas</a><a href="#live">Live</a><a href="#orcamento">Orçamento</a><a href="#instagram">Instagram</a>
+    <div class="social-links social-menu" data-social-links aria-label="Redes sociais da SPH Tour"></div>
   </nav>
+  <div class="social-links social-top" data-social-links aria-label="Redes sociais da SPH Tour"></div>
   <div class="top-actions"><span id="userBadge" class="user-badge" hidden></span><button class="btn btn-ghost" id="loginOpen">Entrar</button><button class="btn btn-primary" data-scroll="#orcamento">Solicitar orçamento</button></div>
 </header>
 
@@ -379,7 +411,8 @@ table{display:block;max-width:100%;overflow-x:auto}
 <section class="section cta" id="orcamento"><div class="container split">
   <div><p class="eyebrow">Orçamento</p><h2>Vamos desenhar sua visita a Poços de Caldas?</h2>
   <p>Envie os dados básicos e a SPH retorna com uma proposta consultiva. Nesta prévia, o envio fica salvo apenas no seu navegador.</p>
-  <button class="btn btn-light" id="whatsDemo" aria-haspopup="dialog" aria-controls="whatsWidget">Conversar no WhatsApp</button></div>
+  <button class="btn btn-light" id="whatsDemo" aria-haspopup="dialog" aria-controls="whatsWidget">Conversar no WhatsApp</button>
+  <div class="contact-social" data-social-wrap><strong>Siga a SPH Tour</strong><div class="social-links social-contact" data-social-links aria-label="Redes sociais da SPH Tour"></div></div></div>
   <form id="quoteForm" class="form-card">
     <label>Nome<input name="nome" required autocomplete="name"></label>
     <label>Empresa/agência (opcional)<input name="empresa"></label>
@@ -427,7 +460,7 @@ table{display:block;max-width:100%;overflow-x:auto}
 
 <footer>
   <div class="container footer-grid">
-    <div><strong>SPH Tour</strong><p>Turismo receptivo em Poços de Caldas/MG. Prévia demonstrativa para apresentação comercial.</p><div id="siteShare"></div></div>
+    <div><strong>SPH Tour</strong><p>Turismo receptivo em Poços de Caldas/MG. Prévia demonstrativa para apresentação comercial.</p><div class="footer-social" data-social-wrap><strong>Siga a SPH Tour</strong><div class="social-links social-footer" data-social-links aria-label="Redes sociais da SPH Tour"></div></div><div id="siteShare"></div></div>
     <div><h3>Créditos das fotos</h3><ul class="credits">
       <li>Cristo ao entardecer e Basílica Nossa Senhora da Saúde — NayaraRN, <a href="https://commons.wikimedia.org/wiki/File:Cristo_Redentor_de_Po%C3%A7os_de_Caldas_ao_entardecer.jpg">Wikimedia Commons</a>, CC BY-SA 4.0.</li>
       <li>Praça Pedro Sanches, Cristo e Palace Hotel — Agnaldo Servo, <a href="https://commons.wikimedia.org/wiki/File:Palace_Hotel_-_Po%C3%A7os_de_Caldas_-_20230304104154.jpg">Wikimedia Commons</a>, CC BY-SA 4.0.</li>
@@ -538,7 +571,7 @@ const seed={
   {id:'n3',categoria:'Gastronomia',titulo:'Sabores mineiros para provar no Mercado Municipal',resumo:'Exemplo demonstrativo sobre queijos, doces e cafés regionais para incluir no roteiro.',imagem:'mercado-municipal.jpg',status:'publicado',destaque:false,corpo:'Matéria demonstrativa de gastronomia.\n\nO Mercado Municipal é um dos pontos para conhecer produtos regionais. Na versão real, preços, boxes e horários serão confirmados na data da publicação.\n\nFoto ilustrativa licenciada do Wikimedia Commons.'},
   {id:'n4',categoria:'Cultura',titulo:'Patrimônio termal: o que observar no centro histórico',resumo:'Exemplo demonstrativo de pauta cultural sobre Thermas, Palace e jardins.',imagem:'thermas.jpg',status:'publicado',destaque:false,corpo:'Pauta cultural demonstrativa.\n\nO centro histórico reúne arquitetura, jardins e memória do termalismo. Guias podem transformar a visita em uma leitura da cidade.\n\nConteúdo real deverá citar fontes e revisar dados históricos.'},
   {id:'n5',categoria:'Cidade',titulo:'Rascunho: bastidores de um city tour para grupos',resumo:'Item demonstrativo em rascunho, visível só no admin até ser publicado.',imagem:'teleferico.jpg',status:'rascunho',destaque:false,corpo:'Rascunho demonstrativo. Publique pelo painel admin para aparecer no Jornal Turístico.'}],
-settings:{youtubeChannelUrl:'',youtubeLiveUrl:'',interviewUrls:['','',''],liveTitle:'Próximo programa: Poços de Caldas em um fim de semana',liveSchedule:'Data e horário serão anunciados pela SPH Tour.',instagramHandle:'sphtur',instagramUrl:'https://www.instagram.com/sphtur/',instagramConfigured:true,whatsappNumber:'',whatsappMessage:'Olá! Como podemos ajudar com sua visita a Poços de Caldas?'}};
+settings:{youtubeChannelUrl:'',youtubeLiveUrl:'',interviewUrls:['','',''],liveTitle:'Próximo programa: Poços de Caldas em um fim de semana',liveSchedule:'Data e horário serão anunciados pela SPH Tour.',instagramHandle:'sphtur',instagramUrl:'https://www.instagram.com/sphtur/',instagramConfigured:true,facebookUrl:'https://facebook.com/sphturismo',tiktokUrl:'',whatsappNumber:'',whatsappMessage:'Olá! Como podemos ajudar com sua visita a Poços de Caldas?'}};
 let db;
 try{db=JSON.parse(localStorage.getItem(KEY))||structuredClone(seed)}catch{db=structuredClone(seed)}
 db.settings={...seed.settings,...(db.settings||{})};if(db.settings.instagramConfigured===undefined&&!db.settings.instagramHandle&&!db.settings.instagramUrl){db.settings.instagramHandle=seed.settings.instagramHandle;db.settings.instagramUrl=seed.settings.instagramUrl;db.settings.instagramConfigured=true}db.liveSuggestions=Array.isArray(db.liveSuggestions)?db.liveSuggestions:[];db.quotes=Array.isArray(db.quotes)?db.quotes:[];db.news=Array.isArray(db.news)&&db.news.length?db.news:structuredClone(seed.news);db.settings.interviewUrls=Array.isArray(db.settings.interviewUrls)?db.settings.interviewUrls:['','',''];
@@ -805,6 +838,43 @@ function instagramProfile(){
  }
  return handle?{url:`https://www.instagram.com/${handle}/`,handle}:{url:'',handle:''};
 }
+function validFacebookUrl(url){
+ try{
+  const u=new URL(String(url||'').trim());
+  const parts=u.pathname.split('/').filter(Boolean);
+  return u.protocol==='https:'&&/(^|\.)facebook\.com$|(^|\.)fb\.com$/.test(u.hostname)&&parts.length>=1&&!['sharer','dialog','login','plugins'].includes(parts[0].toLowerCase());
+ }catch{return false}
+}
+function validTiktokUrl(url){
+ try{
+  const u=new URL(String(url||'').trim());
+  return u.protocol==='https:'&&/(^|\.)tiktok\.com$/.test(u.hostname)&&u.pathname.split('/').filter(Boolean).length>=1;
+ }catch{return false}
+}
+const socialIcons={
+ instagram:'<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.4" cy="6.6" r="1.25" fill="currentColor"/></svg>',
+ facebook:'<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M13.5 21v-7h2.4l.4-3h-2.8V9.1c0-.9.3-1.5 1.6-1.5h1.3V4.9c-.3 0-1.1-.1-2-.1-2 0-3.4 1.2-3.4 3.5V11H8.5v3H11v7h2.5Z"/></svg>',
+ youtube:'<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="2.5" y="6" width="19" height="12" rx="3.5" fill="none" stroke="currentColor" stroke-width="2"/><path fill="currentColor" d="M10 9.4v5.2l4.6-2.6L10 9.4Z"/></svg>',
+ tiktok:'<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M16.4 3h3v3.1c.9.7 2.1 1.1 3.6 1.1v3c-1.4 0-2.6-.3-3.6-.9v5.5c0 3.6-2.5 6.2-6 6.2A5.8 5.8 0 0 1 7.6 15c0-3.3 2.6-5.9 5.9-5.9.3 0 .7 0 1 .1v3.2a2.8 2.8 0 1 0 1.9 2.6V3Z"/></svg>'};
+function socialProfiles(){
+ const instagram=instagramProfile().url;
+ return [
+  ['instagram','Instagram',instagram],
+  ['facebook','Facebook',validFacebookUrl(db.settings.facebookUrl)?String(db.settings.facebookUrl).trim():''],
+  ['youtube','YouTube',validYoutubeUrl(db.settings.youtubeChannelUrl)?String(db.settings.youtubeChannelUrl).trim():''],
+  ['tiktok','TikTok',validTiktokUrl(db.settings.tiktokUrl)?String(db.settings.tiktokUrl).trim():'']]
+  .filter(([, ,url])=>url);
+}
+function renderSocial(){
+ const profiles=socialProfiles();
+ const html=profiles.map(([key,label,url])=>`<a class="social-link social-${key}" href="${esc(url)}" target="_blank" rel="noopener noreferrer" aria-label="${label} da SPH Tour (abre em nova aba)" title="${label} da SPH Tour">${socialIcons[key]}<span class="sr-only">${label}</span></a>`).join('');
+ $$('[data-social-links]').forEach(box=>{
+  box.innerHTML=html;
+  box.hidden=!profiles.length;
+  const wrap=box.closest('[data-social-wrap]');
+  if(wrap)wrap.hidden=!profiles.length;
+ });
+}
 let instagramEmbedObserver=null,instagramEmbedTimer=null;
 function loadInstagramEmbedScript(){
  if(window.instgrm&&window.instgrm.Embeds){window.instgrm.Embeds.process();return}
@@ -948,13 +1018,16 @@ function adminView(){
  <label>Data e horário anunciados<input name="liveSchedule" value="${esc(db.settings.liveSchedule)}"></label>
  <button class="btn btn-primary full">Salvar links da live</button></form></section>
 
- <section class="admin-video-box admin-instagram-box"><h3>Instagram da SPH Tour</h3>
- <p>O perfil padrão conectado é <strong>@sphtur</strong>. Salve outro usuário e/ou URL oficial para atualizar a incorporação, o botão “Seguir” e os links da seção final da página inicial.</p>
- <p class="demo-note"><strong>Como funciona:</strong> a página usa a incorporação pública oficial do Instagram para mostrar o perfil e publicações recentes, sem login e sem raspagem. Se a conta ficar privada ou desativar incorporações, o Instagram pode bloquear o cartão e a grade demonstrativa aparece como reserva. Um feed personalizado, com layout próprio e mais controle, exige conta profissional autorizada via Meta/Instagram API ou serviço de embed autorizado.</p>
- <form id="instagramSettingsForm" class="form-grid">
+ <section class="admin-video-box admin-instagram-box"><h3>Redes sociais da SPH Tour</h3>
+ <p>Os ícones aparecem no topo/menu, na área de contato e no rodapé somente quando a URL salva é válida. Padrões do cliente: Instagram <strong>@sphtur</strong> e Facebook <strong>facebook.com/sphturismo</strong>.</p>
+ <p class="demo-note"><strong>Instagram:</strong> a página usa a incorporação pública oficial para mostrar o perfil e publicações recentes, sem login e sem raspagem. Se a conta ficar privada ou desativar incorporações, o Instagram pode bloquear o cartão e a grade demonstrativa aparece como reserva. Um feed personalizado exige conta profissional autorizada via Meta/Instagram API ou serviço de embed autorizado.</p>
+ <form id="socialSettingsForm" class="form-grid">
  <label>Usuário do Instagram<input name="instagramHandle" placeholder="@sphtur" value="${esc(db.settings.instagramHandle||'')}"></label>
- <label>URL do perfil<input name="instagramUrl" type="url" placeholder="https://www.instagram.com/sphtur/" value="${esc(db.settings.instagramUrl||'')}"></label>
- <button class="btn btn-primary full">Salvar Instagram</button></form></section>
+ <label>URL do Instagram<input name="instagramUrl" type="url" placeholder="https://www.instagram.com/sphtur/" value="${esc(db.settings.instagramUrl||'')}"></label>
+ <label>URL do Facebook<input name="facebookUrl" type="url" placeholder="https://facebook.com/sphturismo" value="${esc(db.settings.facebookUrl||'')}"></label>
+ <label>URL do canal no YouTube<input name="youtubeChannelUrl" type="url" placeholder="https://www.youtube.com/@seucanal" value="${esc(db.settings.youtubeChannelUrl||'')}"></label>
+ <label class="full">URL do TikTok<input name="tiktokUrl" type="url" placeholder="https://www.tiktok.com/@seuusuario" value="${esc(db.settings.tiktokUrl||'')}"></label>
+ <button class="btn btn-primary full">Salvar redes sociais</button></form></section>
  <section class="admin-video-box admin-whatsapp-box"><h3>WhatsApp comercial</h3>
  <p>Cadastre o número que receberá as conversas iniciadas pelo site, sempre com <strong>DDI + DDD</strong>. Exemplo de formato: <strong>+55 35 99999-9999</strong>. O número fica salvo apenas no <code>localStorage</code> desta prévia.</p>
  <p class="demo-note"><strong>Como funciona nesta prévia:</strong> o visitante escreve na janela do site e, ao enviar, é direcionado ao WhatsApp com a mensagem pronta. Quem atende responde diretamente pelo WhatsApp. Conversa bidirecional em tempo real dentro do próprio site, com histórico e respostas incorporadas, exige integração oficial com a <strong>WhatsApp Business Platform/API</strong> ou provedor oficial, com número, permissões, webhooks e regras da Meta.</p>
@@ -1020,7 +1093,7 @@ function openApp(guia=''){
   if((channel&&!validYoutubeUrl(channel))||(live&&!validYoutubeUrl(live))||interviewUrls.some(u=>u&&!validYoutubeUrl(u))){toast('Confira os links: use URLs https do YouTube.');return}
   liveDismissed=false;deactivateLiveFloating(false);
   db.settings={...db.settings,youtubeChannelUrl:channel,youtubeLiveUrl:live,interviewUrls,liveTitle:String(f.get('liveTitle')||'').trim(),liveSchedule:String(f.get('liveSchedule')||'').trim()};
-  save();renderVideo();toast('Links de entrevistas e live atualizados.');};
+  save();renderSocial();renderVideo();toast('Links de entrevistas e live atualizados.');};
 
 
  const newsForm=$('#newsForm');
@@ -1036,13 +1109,17 @@ function openApp(guia=''){
   $$('[data-news-toggle]').forEach(b=>b.onclick=()=>{const n=db.news.find(x=>x.id===b.dataset.newsToggle);if(!n)return;n.status=n.status==='publicado'?'rascunho':'publicado';save();renderNews();openApp();toast(n.status==='publicado'?'Matéria publicada.':'Matéria voltou a rascunho.');});
   $$('[data-news-delete]').forEach(b=>b.onclick=()=>{db.news=db.news.filter(x=>x.id!==b.dataset.newsDelete);save();renderNews();openApp();toast('Matéria excluída.');});
  }
- const instagramForm=$('#instagramSettingsForm');
- if(instagramForm)instagramForm.onsubmit=e=>{e.preventDefault();const f=new FormData(instagramForm);
-  const rawHandle=String(f.get('instagramHandle')||'').trim(),handle=normalizeInstagramHandle(rawHandle),url=String(f.get('instagramUrl')||'').trim();
+ const socialForm=$('#socialSettingsForm');
+ if(socialForm)socialForm.onsubmit=e=>{e.preventDefault();const f=new FormData(socialForm);
+  const rawHandle=String(f.get('instagramHandle')||'').trim(),handle=normalizeInstagramHandle(rawHandle),instagramUrl=String(f.get('instagramUrl')||'').trim();
+  const facebookUrl=String(f.get('facebookUrl')||'').trim(),youtubeChannelUrl=String(f.get('youtubeChannelUrl')||'').trim(),tiktokUrl=String(f.get('tiktokUrl')||'').trim();
   if(rawHandle&&!handle){toast('Confira o usuário do Instagram: use letras, números, ponto ou underline.');return}
-  if(url&&!validInstagramUrl(url)){toast('Confira a URL: use um link https oficial do Instagram.');return}
-  db.settings={...db.settings,instagramHandle:handle,instagramUrl:url,instagramConfigured:true};
-  save();renderInstagram();openApp();toast(handle||url?'Instagram salvo. Incorporação e links atualizados.':'Instagram removido da prévia.');};
+  if(instagramUrl&&!validInstagramUrl(instagramUrl)){toast('Confira a URL do Instagram: use um link https oficial.');return}
+  if(facebookUrl&&!validFacebookUrl(facebookUrl)){toast('Confira a URL do Facebook: use um link https oficial do perfil ou página.');return}
+  if(youtubeChannelUrl&&!validYoutubeUrl(youtubeChannelUrl)){toast('Confira a URL do YouTube: use um link https oficial.');return}
+  if(tiktokUrl&&!validTiktokUrl(tiktokUrl)){toast('Confira a URL do TikTok: use um link https oficial.');return}
+  db.settings={...db.settings,instagramHandle:handle,instagramUrl,instagramConfigured:true,facebookUrl,youtubeChannelUrl,tiktokUrl};
+  save();renderSocial();renderInstagram();renderVideo();openApp();toast('Redes sociais salvas. Ícones e links atualizados.');};
  const whatsappForm=$('#whatsappSettingsForm');
  if(whatsappForm)whatsappForm.onsubmit=e=>{e.preventDefault();const f=new FormData(whatsappForm);
   const rawNumber=String(f.get('whatsappNumber')||'').trim(),number=normalizeWhatsappNumber(rawNumber);
@@ -1091,7 +1168,7 @@ $('#whatsForm').onsubmit=e=>{
  window.open(`https://wa.me/${cfg.number}?text=${encodeURIComponent(texto)}`,'_blank','noopener');
  toast('Abrindo o WhatsApp com sua mensagem pronta.');
 };
-bindShare();const siteShare=$('#siteShare');if(siteShare)siteShare.innerHTML=shareBlock('SPH Tour — Turismo receptivo em Poços de Caldas','Guias, roteiros, jornal turístico, entrevistas e live para conhecer Poços de Caldas.','');renderPublic();bindNews();renderNews();renderVideo();bindFloatingPlayers();renderInstagram();renderWhatsapp();updateAuth();bindScroll();
+bindShare();const siteShare=$('#siteShare');if(siteShare)siteShare.innerHTML=shareBlock('SPH Tour — Turismo receptivo em Poços de Caldas','Guias, roteiros, jornal turístico, entrevistas e live para conhecer Poços de Caldas.','');renderPublic();bindNews();renderNews();renderVideo();bindFloatingPlayers();renderSocial();renderInstagram();renderWhatsapp();updateAuth();bindScroll();
 
 </script>
 </body>
