@@ -360,6 +360,63 @@ footer .share-box small,.live-side .share-box small{color:#ead8c8}
 input[type=color]{min-height:50px;padding:6px;cursor:pointer}
 @media(max-width:760px){.admin-backup-actions .btn{width:100%;justify-content:center;text-align:center}}
 
+
+/* Agenda cultural e de turismo */
+.agenda-section{background:linear-gradient(180deg,#fff8ec,#f7f1e3)}
+.agenda-head{align-items:center}
+.agenda-updated{flex:0 0 auto;background:#17130f;color:#ffb27d;border-radius:999px;padding:9px 16px;font-weight:900;font-size:.9rem;white-space:nowrap}
+.agenda-filters{display:flex;gap:8px;flex-wrap:wrap;margin:8px 0 6px}
+.agenda-filters button{border:1px solid #17130f;background:#fff;color:#17130f;border-radius:999px;padding:10px 16px;font:inherit;font-weight:850;cursor:pointer;min-height:44px;display:inline-flex;align-items:center;gap:8px}
+.agenda-filters button.active{background:#17130f;color:#fff}
+.agenda-count{background:#c75b26;color:#fff;border-radius:999px;min-width:26px;padding:1px 7px;font-size:.8rem;font-weight:900;text-align:center}
+.agenda-filters button.active .agenda-count{background:#fff;color:#c75b26}
+.agenda-meta{color:var(--muted);font-weight:750;margin:10px 0 4px}
+.agenda-day{margin-top:34px}
+.agenda-day-title{font-family:Georgia,'Times New Roman',serif;font-size:1.45rem;color:#17130f;margin:0 0 16px;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.agenda-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:16px}
+.agenda-card{display:flex;gap:16px;background:#fff;border:1px solid var(--line);border-radius:20px;padding:18px;box-shadow:0 8px 28px rgba(33,20,12,.07)}
+.agenda-date{flex:0 0 72px;align-self:flex-start;background:#17130f;color:#fff;border-radius:16px;padding:12px 6px;text-align:center;border-bottom:5px solid #c75b26}
+.agenda-date strong{display:block;font-family:Georgia,'Times New Roman',serif;font-size:1.55rem;line-height:1.05}
+.agenda-date span{display:block;text-transform:uppercase;letter-spacing:.08em;font-weight:900;color:#ffb27d;font-size:.82rem}
+.agenda-date small{display:block;color:#e8dccb;text-transform:capitalize;font-size:.78rem}
+.agenda-card-body{flex:1;min-width:0;display:flex;flex-direction:column}
+.agenda-card h3{margin:.05em 0 .35em;font-size:1.16rem;color:#17130f}
+.agenda-when,.agenda-where{margin:.12em 0;color:var(--muted);font-weight:700}
+.agenda-badges{display:flex;gap:7px;flex-wrap:wrap;margin:12px 0}
+.agenda-badge{display:inline-block;border-radius:999px;padding:4px 11px;font-size:.78rem;font-weight:900}
+.agenda-badge.hoje{background:#c75b26;color:#fff}
+.agenda-badge.gratuito{background:#dff3e4;color:#146c2e}
+.agenda-badge.coberto{background:#e3edf7;color:#24567d}
+.agenda-badge.ingresso{background:#17130f;color:#ffb27d}
+.agenda-badge.confirmar{background:#fff0c7;color:#7a5200}
+.agenda-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:auto}
+.agenda-actions .btn{text-decoration:none;display:inline-flex;align-items:center;justify-content:center;min-height:42px}
+.agenda-warning{margin:34px 0 0;background:#fff3d6;border-left:5px solid #c75b26;border-radius:14px;padding:15px 18px;color:#5b3a12}
+.agenda-cta{margin-top:22px;background:#17130f;color:#f2e7dc;border-radius:22px;padding:28px;display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
+.agenda-cta h3{color:#fff;font-family:Georgia,'Times New Roman',serif;font-size:1.6rem;margin:.1em 0 .35em}
+.agenda-cta p{margin:0;color:#ead8c8;max-width:620px}
+.agenda-cta .actions{margin-top:0}
+@media(max-width:760px){
+ .agenda-head{align-items:flex-start}
+ .agenda-filters{flex-wrap:nowrap;overflow-x:auto;padding-bottom:8px;-webkit-overflow-scrolling:touch;scrollbar-width:none}
+ .agenda-filters::-webkit-scrollbar{display:none}
+ .agenda-filters button{flex:0 0 auto}
+ .agenda-list{grid-template-columns:1fr}
+ .agenda-card{gap:13px;padding:15px}
+ .agenda-date{flex-basis:62px}
+ .agenda-actions{display:grid;grid-template-columns:1fr 1fr}
+ .agenda-actions .btn{width:100%;padding-left:8px;padding-right:8px}
+ .agenda-cta{padding:22px}
+ .agenda-cta .actions{display:grid;grid-template-columns:1fr;width:100%}
+ .agenda-cta .btn{width:100%}
+}
+@media(max-width:430px){
+ .agenda-card{flex-direction:column}
+ .agenda-date{display:flex;align-items:center;gap:8px;padding:9px 14px}
+ .agenda-date strong{font-size:1.25rem}
+ .agenda-actions{grid-template-columns:1fr}
+}
+
 </style>
 </head>
 <body>
@@ -370,7 +427,7 @@ input[type=color]{min-height:50px;padding:6px;cursor:pointer}
   <nav id="nav" aria-label="Navegação principal">
     <a href="#servicos">Serviços</a><a href="#app">Aplicativo</a><a href="#pocos">Conheça Poços</a><a href="#historia">História</a>
     <a href="#pontos">Pontos turísticos</a><a href="#guias">Guias</a><a href="#restaurantes">Restaurantes</a>
-    <a href="#roteiros">Roteiros</a><a href="#jornal">Jornal Turístico</a><a href="#entrevistas">Entrevistas</a><a href="#live">Live</a><a href="#orcamento">Orçamento</a><a href="#instagram">Instagram</a>
+    <a href="#roteiros">Roteiros</a><a href="#agenda">Agenda</a><a href="#jornal">Jornal Turístico</a><a href="#entrevistas">Entrevistas</a><a href="#live">Live</a><a href="#orcamento">Orçamento</a><a href="#instagram">Instagram</a>
     <div class="social-links social-menu" data-social-links aria-label="Redes sociais da SPH Turismo e Arte"></div>
   </nav>
   <div class="social-links social-top" data-social-links aria-label="Redes sociais da SPH Turismo e Arte"></div>
@@ -468,7 +525,7 @@ input[type=color]{min-height:50px;padding:6px;cursor:pointer}
   </div>
 
   <div class="grid cards three app-agenda-cards">
-    <article class="card"><span class="tag">Agenda</span><h3 data-content="agendaCardTitle">Eventos e programação</h3><p data-content="agendaCardText">Agenda turística conectada ao Jornal Turístico, publicada somente após confirmação oficial.</p><button class="btn btn-ghost btn-small" data-scroll="#jornal">Abrir Jornal Turístico</button></article>
+    <article class="card"><span class="tag">Agenda</span><h3 data-content="agendaCardTitle">Eventos e programação</h3><p data-content="agendaCardText">Agenda turística conectada ao Jornal Turístico, publicada somente após confirmação oficial.</p><button class="btn btn-ghost btn-small" data-scroll="#agenda">Abrir a Agenda</button></article>
     <article class="card"><span class="tag">Missas</span><h3 data-content="missaTitle">Horários para confirmar</h3><p data-content="missaText">Espaço para horários de missas e celebrações, sempre com fonte e data de atualização da paróquia.</p><button class="btn btn-ghost btn-small" data-local-jump="missa">Buscar missa no app</button></article>
     <article class="card"><span class="tag">Ao Vivo</span><h3>SPH ao vivo e entrevistas</h3><p>Live, entrevistas e bastidores para o visitante continuar conectado depois do passeio.</p><button class="btn btn-ghost btn-small" data-scroll="#live">Ver área Ao Vivo</button></article>
   </div>
@@ -559,6 +616,23 @@ input[type=color]{min-height:50px;padding:6px;cursor:pointer}
   <div class="grid cards three" id="routeCards"></div>
 </div></section>
 
+
+<section class="section agenda-section" id="agenda"><div class="container">
+  <div class="section-head agenda-head"><div>
+    <p class="eyebrow dark">Agenda cultural e de turismo</p>
+    <h2>Agenda de Poços de Caldas</h2>
+    <p class="lead">Programação da cidade para montar o passeio: exposições, Natal, música e atrações para famílias e grupos. Toque em <strong>Como chegar</strong> para abrir o mapa ou pergunte à SPH pelo WhatsApp.</p>
+  </div><span class="agenda-updated">Atualizado em 15/12/2026</span></div>
+  <div class="agenda-filters" id="agendaFilters" role="group" aria-label="Filtrar eventos da agenda"></div>
+  <p class="agenda-meta" id="agendaMeta" role="status" aria-live="polite"></p>
+  <div id="agendaDays"></div>
+  <p class="agenda-warning"><strong>Atenção:</strong> horários, locais e ingressos podem mudar por decisão dos organizadores ou por causa do tempo. Confirme antes de sair, principalmente em eventos ao ar livre.</p>
+  <div class="agenda-cta">
+    <div><h3>Quer encaixar um evento no seu roteiro?</h3><p>A SPH monta o passeio em volta da programação: city tour, deslocamento, paradas e horário de chegada sem correria.</p></div>
+    <div class="actions"><button class="btn btn-accent" data-scroll="#orcamento">Pedir orçamento</button><button class="btn btn-light" data-scroll="#app">Abrir o aplicativo</button></div>
+  </div>
+</div></section>
+
 <section class="section news-section" id="jornal"><div class="container">
   <div class="section-head"><div><p class="eyebrow dark">Jornal Turístico</p><h2>Poços de Caldas em pauta</h2>
   <p class="lead">Notícias oficiais de turismo da <strong>Prefeitura de Poços de Caldas</strong>, atualizadas automaticamente, ao lado das matérias editoriais da SPH. Título e resumo curto aqui; a matéria completa fica no site oficial.</p></div></div>
@@ -576,14 +650,6 @@ input[type=color]{min-height:50px;padding:6px;cursor:pointer}
   <p class="news-source-status" id="newsSourceStatus" role="status">Buscando notícias oficiais de turismo da Prefeitura de Poços de Caldas…</p>
   <div id="newsHeadline"></div>
   <div class="grid cards three news-grid" id="newsGrid"></div>
-  <aside class="agenda-box" aria-label="Agenda de eventos a confirmar">
-    <h3 data-content="agendaTitle">Agenda de eventos · a confirmar</h3>
-    <ul id="agendaList">
-      <li><strong>Programação cultural</strong><span>Data, local e fonte serão publicados após confirmação oficial.</span></li>
-      <li><strong>Feiras e gastronomia</strong><span>Espaço reservado para eventos confirmados de produtores e restaurantes.</span></li>
-      <li><strong>Passeios em grupo</strong><span>Saídas da SPH Turismo e Arte entrarão aqui somente com operação confirmada.</span></li>
-    </ul>
-  </aside>
 </div></section>
 
 <section class="section alt"><div class="container">
@@ -822,7 +888,7 @@ const seed={
   {id:'n3',categoria:'Gastronomia',titulo:'Sabores mineiros para provar no Mercado Municipal',resumo:'Exemplo demonstrativo sobre queijos, doces e cafés regionais para incluir no roteiro.',imagem:'mercado-municipal.jpg',status:'publicado',destaque:false,corpo:'Matéria demonstrativa de gastronomia.\n\nO Mercado Municipal é um dos pontos para conhecer produtos regionais. Na versão real, preços, boxes e horários serão confirmados na data da publicação.\n\nFoto ilustrativa licenciada do Wikimedia Commons.'},
   {id:'n4',categoria:'Cultura',titulo:'Patrimônio termal: o que observar no centro histórico',resumo:'Exemplo demonstrativo de pauta cultural sobre Thermas, Palace e jardins.',imagem:'thermas.jpg',status:'publicado',destaque:false,corpo:'Pauta cultural demonstrativa.\n\nO centro histórico reúne arquitetura, jardins e memória do termalismo. Guias podem transformar a visita em uma leitura da cidade.\n\nConteúdo real deverá citar fontes e revisar dados históricos.'},
   {id:'n5',categoria:'Cidade',titulo:'Rascunho: bastidores de um city tour para grupos',resumo:'Item demonstrativo em rascunho, visível só no admin até ser publicado.',imagem:'teleferico.jpg',status:'rascunho',destaque:false,corpo:'Rascunho demonstrativo. Publique pelo painel admin para aparecer no Jornal Turístico.'}],
-settings:{youtubeChannelUrl:YOUTUBE_CHANNEL_URL,youtubeConfigured:true,youtubeLiveUrl:'',interviewUrls:['','',''],liveTitle:'Próximo programa: Poços de Caldas em um fim de semana',liveSchedule:'Data e horário serão anunciados pela SPH Turismo e Arte.',instagramHandle:'sphtur',instagramUrl:'https://www.instagram.com/sphtur/',instagramConfigured:true,facebookUrl:'https://facebook.com/sphturismo',tiktokUrl:'',whatsappNumber:'5535992641549',whatsappConfigured:true,whatsappMessage:'Olá! Sou da SPH Turismo e Arte. Como posso ajudar com sua visita a Poços de Caldas?',content:{brandName:'SPH Turismo e Arte',brandShort:'Turismo e Arte',slogan:'Poços de Caldas · MG',logoText:'SPH',logoUrl:'',colors:{primary:'#17130f',accent:'#c75b26',whats:'#25d366',background:'#f7f3ee'},heroEyebrow:'Agência de turismo receptivo · Poços de Caldas e região',heroTitle:'Descubra Poços de Caldas com quem vive a cidade.',heroText:'A SPH Turismo e Arte recebe famílias, grupos, escolas e empresas com guias credenciados Cadastur e experiências culturais, históricas e gastronômicas.',heroPoints:['City tour de 3 a 4 horas · R$ 400','Guias credenciados Cadastur','Google 4,8 · 34 avaliações','Atendimento todos os dias, 9h–17h'],aboutTitle:'Conhecer, acolher e contar a história da cidade',aboutText:'A SPH Turismo e Arte é uma agência de turismo receptivo em Poços de Caldas especializada em passeios, city tours e experiências culturais, históricas e gastronômicas na cidade e na região.',rating:'★ 4,8',reviews:'34 avaliações',cadastur:'Guias credenciados Cadastur',cadasturFooter:'Guias credenciados Cadastur',hours:'Atendimento 9h–17h',appEyebrow:'Aplicativo SPH · PWA de receptivo',appTitle:'Poços de Caldas no bolso, com a SPH junto no passeio',appText:'A experiência do aplicativo do cliente foi incorporada a esta plataforma: busca local rápida, roteiros, orçamento de grupo pelo WhatsApp, agenda, parceiros e voucher em um só lugar.',installTitle:'Instalar aplicativo',installText:'Adicione à tela inicial para abrir como app, sem ocupar espaço como um aplicativo de loja.',agendaTitle:'Agenda de eventos · a confirmar',agendaCardTitle:'Eventos e programação',agendaCardText:'Agenda turística conectada ao Jornal Turístico, publicada somente após confirmação oficial.',missaTitle:'Horários para confirmar',missaText:'Espaço para horários de missas e celebrações, sempre com fonte e data de atualização da paróquia.',footerText:'Agência de turismo receptivo em Poços de Caldas/MG. Atendimento todos os dias, das 9h às 17h.',services:[['City tour em Poços de Caldas','Meio período de 3 a 4 horas com guia credenciado Cadastur. Valor público divulgado: R$ 400. Confirme inclusões e disponibilidade.','R$ 400 · 3–4h'],['Passeios culturais e históricos','Patrimônio termal, centro histórico, jardins, mirantes e histórias que ajudam a entender a cidade.','Sob consulta'],['Experiências gastronômicas','Sabores mineiros e paradas selecionadas conforme o perfil do grupo e a disponibilidade.','Sob consulta'],['Grupos, excursões e escolas','Roteiro, horários, deslocamentos, paradas estratégicas, alimentação e segurança coordenados localmente.','Sob consulta'],['Famílias e empresas','Atendimento personalizado para visitantes, famílias e grupos corporativos em Poços e região.','Sob consulta'],['Agências parceiras','Receptivo local com city tour completo, guias credenciados, transporte e logística sob consulta.','Parceria']],routes:[['City tour · meio período','3 a 4 horas com guia credenciado Cadastur por R$ 400, conforme valor público divulgado. Roteiro e inclusões confirmados na reserva.','Roteiro sugerido'],['Cultura e história','Centro termal, patrimônio, jardins e narrativas sobre a formação de Poços de Caldas.','Roteiro sugerido'],['Natureza e mirantes','Serra, Cristo, jardins e cachoeiras combinados conforme clima, mobilidade e tempo disponível.','Roteiro sugerido'],['Sabores mineiros','Experiência gastronômica com paradas regionais selecionadas para o perfil do grupo.','Roteiro sugerido'],['Grupos e escolas','Programação coordenada com tempos, deslocamentos, alimentação e paradas estratégicas.','Roteiro sugerido'],['Empresas e agências','Receptivo local e roteiros personalizados para grupos, excursões e parceiros.','Roteiro sugerido']],agenda:[['Programação cultural','Data, local e fonte serão publicados após confirmação oficial.'],['Feiras e gastronomia','Espaço reservado para eventos confirmados de produtores e restaurantes.'],['Passeios em grupo','Saídas da SPH Turismo e Arte entrarão aqui somente com operação confirmada.']],interviewTitles:['','', '']}}};
+settings:{youtubeChannelUrl:YOUTUBE_CHANNEL_URL,youtubeConfigured:true,youtubeLiveUrl:'',interviewUrls:['','',''],liveTitle:'Próximo programa: Poços de Caldas em um fim de semana',liveSchedule:'Data e horário serão anunciados pela SPH Turismo e Arte.',instagramHandle:'sphtur',instagramUrl:'https://www.instagram.com/sphtur/',instagramConfigured:true,facebookUrl:'https://facebook.com/sphturismo',tiktokUrl:'',whatsappNumber:'5535992641549',whatsappConfigured:true,whatsappMessage:'Olá! Sou da SPH Turismo e Arte. Como posso ajudar com sua visita a Poços de Caldas?',content:{brandName:'SPH Turismo e Arte',brandShort:'Turismo e Arte',slogan:'Poços de Caldas · MG',logoText:'SPH',logoUrl:'',colors:{primary:'#17130f',accent:'#c75b26',whats:'#25d366',background:'#f7f3ee'},heroEyebrow:'Agência de turismo receptivo · Poços de Caldas e região',heroTitle:'Descubra Poços de Caldas com quem vive a cidade.',heroText:'A SPH Turismo e Arte recebe famílias, grupos, escolas e empresas com guias credenciados Cadastur e experiências culturais, históricas e gastronômicas.',heroPoints:['City tour de 3 a 4 horas · R$ 400','Guias credenciados Cadastur','Google 4,8 · 34 avaliações','Atendimento todos os dias, 9h–17h'],aboutTitle:'Conhecer, acolher e contar a história da cidade',aboutText:'A SPH Turismo e Arte é uma agência de turismo receptivo em Poços de Caldas especializada em passeios, city tours e experiências culturais, históricas e gastronômicas na cidade e na região.',rating:'★ 4,8',reviews:'34 avaliações',cadastur:'Guias credenciados Cadastur',cadasturFooter:'Guias credenciados Cadastur',hours:'Atendimento 9h–17h',appEyebrow:'Aplicativo SPH · PWA de receptivo',appTitle:'Poços de Caldas no bolso, com a SPH junto no passeio',appText:'A experiência do aplicativo do cliente foi incorporada a esta plataforma: busca local rápida, roteiros, orçamento de grupo pelo WhatsApp, agenda, parceiros e voucher em um só lugar.',installTitle:'Instalar aplicativo',installText:'Adicione à tela inicial para abrir como app, sem ocupar espaço como um aplicativo de loja.',agendaTitle:'Agenda de eventos · a confirmar',agendaCardTitle:'Agenda de Poços de Caldas',agendaCardText:'Eventos culturais e de turismo da cidade, com filtros para hoje, semana, gratuito e coberto em dia de chuva.',missaTitle:'Horários para confirmar',missaText:'Espaço para horários de missas e celebrações, sempre com fonte e data de atualização da paróquia.',footerText:'Agência de turismo receptivo em Poços de Caldas/MG. Atendimento todos os dias, das 9h às 17h.',services:[['City tour em Poços de Caldas','Meio período de 3 a 4 horas com guia credenciado Cadastur. Valor público divulgado: R$ 400. Confirme inclusões e disponibilidade.','R$ 400 · 3–4h'],['Passeios culturais e históricos','Patrimônio termal, centro histórico, jardins, mirantes e histórias que ajudam a entender a cidade.','Sob consulta'],['Experiências gastronômicas','Sabores mineiros e paradas selecionadas conforme o perfil do grupo e a disponibilidade.','Sob consulta'],['Grupos, excursões e escolas','Roteiro, horários, deslocamentos, paradas estratégicas, alimentação e segurança coordenados localmente.','Sob consulta'],['Famílias e empresas','Atendimento personalizado para visitantes, famílias e grupos corporativos em Poços e região.','Sob consulta'],['Agências parceiras','Receptivo local com city tour completo, guias credenciados, transporte e logística sob consulta.','Parceria']],routes:[['City tour · meio período','3 a 4 horas com guia credenciado Cadastur por R$ 400, conforme valor público divulgado. Roteiro e inclusões confirmados na reserva.','Roteiro sugerido'],['Cultura e história','Centro termal, patrimônio, jardins e narrativas sobre a formação de Poços de Caldas.','Roteiro sugerido'],['Natureza e mirantes','Serra, Cristo, jardins e cachoeiras combinados conforme clima, mobilidade e tempo disponível.','Roteiro sugerido'],['Sabores mineiros','Experiência gastronômica com paradas regionais selecionadas para o perfil do grupo.','Roteiro sugerido'],['Grupos e escolas','Programação coordenada com tempos, deslocamentos, alimentação e paradas estratégicas.','Roteiro sugerido'],['Empresas e agências','Receptivo local e roteiros personalizados para grupos, excursões e parceiros.','Roteiro sugerido']],agendaEvents:[["2026-12-16", "Exposição nas Thermas Antônio Carlos", "9h às 19h", "Thermas Antônio Carlos", "coberto"], ["2026-12-16", "Mostra Sesc", "19h às 21h30", "Sesc Poços de Caldas", "coberto"], ["2026-12-16", "Exposição Olhar Sulfuroso", "9h30 às 17h", "Museu Histórico e Geográfico", "gratuito, coberto"], ["2026-12-17", "Natal no CEU", "14h", "CEU das Artes", "gratuito"], ["2026-12-17", "Mostra Sesc — último dia", "19h às 21h30", "Sesc Poços de Caldas", "coberto"], ["2026-12-17", "Exposição Olhar Sulfuroso", "9h30 às 17h", "Museu Histórico e Geográfico", "gratuito, coberto"], ["2026-12-18", "Luzes na Montanha", "Subidas 17h às 20h · descidas até 22h", "Teleférico e Cristo Redentor", "ingresso R$ 78 · meia R$ 39"], ["2026-12-18", "Parada de Natal", "19h", "Praça Pedro Sanches", "gratuito"], ["2026-12-18", "Casinha do Papai Noel", "19h30 às 21h30", "Centro", "gratuito"], ["2026-12-19", "Caravana de Natal Coca-Cola", "19h", "Represa Bortolan", "gratuito"], ["2026-12-19", "Papai Noel no Cristo", "19h às 21h", "Cristo Redentor", "gratuito"], ["2026-12-19", "Banda Sinfônica", "20h30", "Theatro Palace Casino", "coberto"], ["2026-12-19", "Luzes na Montanha", "Subidas 17h às 20h · descidas até 22h", "Teleférico e Cristo Redentor", "ingresso R$ 78 · meia R$ 39"], ["2026-12-19", "Casinha do Papai Noel", "19h30 às 21h30", "Centro", "gratuito"], ["2026-12-20", "Vila de Natal e Artesanato", "10h às 18h", "Centro", "gratuito"], ["2026-12-20", "Luzes na Montanha", "Subidas 17h às 20h · descidas até 22h", "Teleférico e Cristo Redentor", "ingresso R$ 78 · meia R$ 39"], ["2026-12-20", "Exposição Olhar Sulfuroso", "9h às 13h", "Museu Histórico e Geográfico", "gratuito, coberto"], ["2026-12-21", "Carreata de Natal", "18h", "Coreto da Praça Pedro Sanches", "gratuito"], ["2026-12-21", "Coral São Francisco Santa Clara", "19h", "Assis Figueiredo com Prefeito Chagas", "gratuito"], ["2026-12-21", "Casinha do Papai Noel", "19h30 às 21h30", "Centro", "gratuito"], ["2026-12-21", "Luzes na Montanha", "Subidas 17h às 20h · descidas até 22h", "Teleférico e Cristo Redentor", "ingresso R$ 78 · meia R$ 39"], ["2026-12-22", "Casinha do Papai Noel — último dia", "19h30 às 21h30", "Centro", "gratuito"], ["2026-12-22", "Luzes na Montanha", "Subidas 17h às 20h · descidas até 22h", "Teleférico e Cristo Redentor", "ingresso R$ 78 · meia R$ 39"], ["2026-12-23", "Luzes na Montanha", "Subidas 17h às 20h · descidas até 22h", "Teleférico e Cristo Redentor", "ingresso R$ 78 · meia R$ 39"], ["2026-12-26/2026-12-30", "Luzes na Montanha — de 26 a 30/12", "Subidas 17h às 20h · descidas até 22h", "Teleférico e Cristo Redentor", "ingresso R$ 78 · meia R$ 39"], ["2026-12-26/2026-12-30", "Exposição Olhar Sulfuroso — até 30/12", "Ter–sex 9h30 às 17h · sáb 12h30 às 16h30 · dom 9h às 13h", "Museu Histórico e Geográfico", "gratuito, coberto"]],agenda:[['Programação cultural','Data, local e fonte serão publicados após confirmação oficial.'],['Feiras e gastronomia','Espaço reservado para eventos confirmados de produtores e restaurantes.'],['Passeios em grupo','Saídas da SPH Turismo e Arte entrarão aqui somente com operação confirmada.']],interviewTitles:['','', '']}}};
 let db;
 try{db=JSON.parse(localStorage.getItem(KEY))||structuredClone(seed)}catch{db=structuredClone(seed)}
 db.settings={...seed.settings,...(db.settings||{})};if(db.settings.youtubeConfigured===undefined&&!db.settings.youtubeChannelUrl){db.settings.youtubeChannelUrl=YOUTUBE_CHANNEL_URL;db.settings.youtubeConfigured=true}if(db.settings.instagramConfigured===undefined&&!db.settings.instagramHandle&&!db.settings.instagramUrl){db.settings.instagramHandle=seed.settings.instagramHandle;db.settings.instagramUrl=seed.settings.instagramUrl;db.settings.instagramConfigured=true}if(db.settings.whatsappConfigured===undefined&&!db.settings.whatsappNumber){db.settings.whatsappNumber=seed.settings.whatsappNumber;db.settings.whatsappConfigured=true;if(!db.settings.whatsappMessage||db.settings.whatsappMessage==='Olá! Como podemos ajudar com sua visita a Poços de Caldas?')db.settings.whatsappMessage=seed.settings.whatsappMessage}db.liveSuggestions=Array.isArray(db.liveSuggestions)?db.liveSuggestions:[];db.quotes=Array.isArray(db.quotes)?db.quotes:[];db.news=Array.isArray(db.news)&&db.news.length?db.news:structuredClone(seed.news);db.settings.interviewUrls=Array.isArray(db.settings.interviewUrls)?db.settings.interviewUrls:['','',''];db.settings.content={...structuredClone(seed.settings.content),...(db.settings.content||{}),colors:{...seed.settings.content.colors,...((db.settings.content||{}).colors||{})}};
@@ -1445,7 +1511,8 @@ function adminView(){
   <label>Agenda — título<input name="agendaTitle" value="${esc(c.agendaTitle||'')}"></label>
   <label>Agenda — card título<input name="agendaCardTitle" value="${esc(c.agendaCardTitle||'')}"></label>
   <label class="full">Agenda — card texto<textarea name="agendaCardText" rows="2">${esc(c.agendaCardText||'')}</textarea></label>
-  <label class="full">Agenda/missas — itens (um por linha: Título | descrição)<textarea name="agenda" rows="4">${esc(itemsToLines(c.agenda))}</textarea></label>
+  <label class="full">Agenda — eventos (um por linha: Data AAAA-MM-DD ou AAAA-MM-DD/AAAA-MM-DD | Título | horário | local | selos: gratuito, coberto, ingresso R$ ...)<textarea name="agendaEvents" rows="12">${esc(itemsToLines(c.agendaEvents))}</textarea></label>
+  <label class="full">Agenda/missas — itens de apoio (um por linha: Título | descrição)<textarea name="agenda" rows="4">${esc(itemsToLines(c.agenda))}</textarea></label>
   <label>Missas — título<input name="missaTitle" value="${esc(c.missaTitle||'')}"></label>
   <label>Missas — texto<input name="missaText" value="${esc(c.missaText||'')}"></label>
   <label class="full">Entrevistas — títulos (um por linha, até 3)<textarea name="interviewTitles" rows="3">${esc((c.interviewTitles||[]).join('\n'))}</textarea></label>
@@ -1552,7 +1619,7 @@ function openApp(guia=''){
    installTitle:get('installTitle'),installText:get('installText'),
    services:linesToItems(get('services'),3),routes:linesToItems(get('routes'),3),
    agendaTitle:get('agendaTitle'),agendaCardTitle:get('agendaCardTitle'),agendaCardText:get('agendaCardText'),
-   agenda:linesToItems(get('agenda'),2),missaTitle:get('missaTitle'),missaText:get('missaText'),
+   agendaEvents:linesToItems(get('agendaEvents'),5),agenda:linesToItems(get('agenda'),2),missaTitle:get('missaTitle'),missaText:get('missaText'),
    interviewTitles:get('interviewTitles').split('\n').map(s=>s.trim()).slice(0,3),
    footerText:get('footerText'),cadasturFooter:get('cadasturFooter')};
   save();refreshAll();toast('Alterações salvas neste navegador e aplicadas na prévia.');};
@@ -1663,6 +1730,97 @@ $('#whatsForm').onsubmit=e=>{
  toast('Abrindo o WhatsApp com sua mensagem pronta.');
 };
 
+
+/* --- Agenda cultural e de turismo (eventos editáveis no Painel do cliente) --- */
+let agendaFilter='todos';
+function agendaEvents(){
+ const raw=(contentCfg()&&contentCfg().agendaEvents)||seed.settings.content.agendaEvents||[];
+ return raw.map(parts=>{
+  const [range='',titulo='',horario='',local='',selos='']=Array.isArray(parts)?parts:[];
+  const [inicio='',fim='']=String(range).split('/').map(s=>s.trim());
+  const tags=String(selos||'').toLowerCase();
+  const ingresso=(String(selos||'').match(/ingresso[^,;]*/i)||[''])[0].trim();
+  return {inicio,fim:fim||inicio,titulo:String(titulo||'').trim(),horario:String(horario||'').trim(),local:String(local||'').trim(),
+   gratuito:/gratuito/.test(tags),coberto:/coberto/.test(tags),ingresso};
+ }).filter(e=>/^\d{4}-\d{2}-\d{2}$/.test(e.inicio)&&e.titulo)
+   .sort((a,b)=>a.inicio.localeCompare(b.inicio)||agendaStartMinutes(a.horario)-agendaStartMinutes(b.horario));
+}
+function agendaStartMinutes(horario){
+ const m=String(horario||'').match(/(\d{1,2})h(\d{2})?/);
+ return m?Number(m[1])*60+Number(m[2]||0):24*60;
+}
+function isoLocalDate(d=new Date()){
+ return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
+}
+function agendaMatches(e,filter,hoje=isoLocalDate()){
+ if(filter==='hoje')return e.inicio<=hoje&&hoje<=e.fim;
+ if(filter==='semana'){
+  const fim=new Date(hoje+'T12:00:00');fim.setDate(fim.getDate()+6);
+  return e.inicio<=isoLocalDate(fim)&&e.fim>=hoje;
+ }
+ if(filter==='gratuito')return e.gratuito;
+ if(filter==='coberto')return e.coberto;
+ return true;
+}
+function agendaDayLabel(iso){
+ const d=new Date(iso+'T12:00:00');
+ const semana=new Intl.DateTimeFormat('pt-BR',{weekday:'long'}).format(d);
+ const data=new Intl.DateTimeFormat('pt-BR',{day:'numeric',month:'long'}).format(d);
+ return `${semana.charAt(0).toUpperCase()+semana.slice(1)}, ${data}`;
+}
+function agendaDateBlock(e){
+ const d=new Date(e.inicio+'T12:00:00');
+ const mes=new Intl.DateTimeFormat('pt-BR',{month:'short'}).format(d).replace('.','');
+ const dia=e.fim!==e.inicio?`${Number(e.inicio.slice(8))}–${Number(e.fim.slice(8))}`:String(Number(e.inicio.slice(8)));
+ const semana=new Intl.DateTimeFormat('pt-BR',{weekday:'short'}).format(d).replace('.','');
+ return `<div class="agenda-date" aria-hidden="true"><strong>${esc(dia)}</strong><span>${esc(mes)}</span><small>${esc(semana)}</small></div>`;
+}
+function agendaCard(e,hoje){
+ const badges=[];
+ if(e.inicio<=hoje&&hoje<=e.fim)badges.push('<span class="agenda-badge hoje">Hoje</span>');
+ if(e.gratuito)badges.push('<span class="agenda-badge gratuito">Gratuito</span>');
+ if(e.coberto)badges.push('<span class="agenda-badge coberto">Coberto · bom para chuva</span>');
+ if(e.ingresso)badges.push(`<span class="agenda-badge ingresso">${esc(e.ingresso.replace(/^ingresso/i,'Ingresso'))}</span>`);
+ if(!e.gratuito&&!e.ingresso)badges.push('<span class="agenda-badge confirmar">Entrada a confirmar</span>');
+ const maps=`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(e.local+', Poços de Caldas MG')}`;
+ const cfg=whatsappConfig();
+ const dataTxt=e.fim!==e.inicio?`${e.inicio.slice(8)}/${e.inicio.slice(5,7)} a ${e.fim.slice(8)}/${e.fim.slice(5,7)}`:`${e.inicio.slice(8)}/${e.inicio.slice(5,7)}`;
+ const msg=`Olá! Vi na agenda da SPH o evento "${e.titulo}" (${dataTxt}, ${e.horario}, ${e.local}). Pode me passar mais informações e como encaixar no passeio?`;
+ const whats=cfg.configured?`https://wa.me/${cfg.number}?text=${encodeURIComponent(msg)}`:'#agenda';
+ return `<article class="agenda-card">${agendaDateBlock(e)}<div class="agenda-card-body">
+  <h3>${esc(e.titulo)}</h3>
+  <p class="agenda-when">🕐 ${esc(e.horario)}</p>
+  <p class="agenda-where">📍 ${esc(e.local)} · Poços de Caldas/MG</p>
+  <div class="agenda-badges">${badges.join('')}</div>
+  <div class="agenda-actions"><a class="btn btn-ghost btn-small" href="${maps}" target="_blank" rel="noopener noreferrer">Como chegar</a><a class="btn btn-whatsapp btn-small" href="${whats}" target="_blank" rel="noopener noreferrer">Perguntar à SPH</a></div>
+ </div></article>`;
+}
+function renderAgenda(){
+ const filtersBox=$('#agendaFilters'),daysBox=$('#agendaDays'),meta=$('#agendaMeta');
+ if(!filtersBox||!daysBox)return;
+ const events=agendaEvents(),hoje=isoLocalDate();
+ const defs=[['todos','Todos'],['hoje','Hoje'],['semana','Esta semana'],['gratuito','Gratuito'],['coberto','Coberto (chuva)']];
+ filtersBox.innerHTML=defs.map(([key,label])=>{
+  const count=events.filter(e=>agendaMatches(e,key,hoje)).length;
+  return `<button type="button" data-agenda-filter="${key}" class="${agendaFilter===key?'active':''}" aria-pressed="${agendaFilter===key}">${label} <span class="agenda-count">${count}</span></button>`;
+ }).join('');
+ $$('[data-agenda-filter]',filtersBox).forEach(b=>b.onclick=()=>{agendaFilter=b.dataset.agendaFilter;renderAgenda()});
+ const visible=events.filter(e=>agendaMatches(e,agendaFilter,hoje));
+ if(meta)meta.textContent=visible.length===1?'1 evento na agenda':`${visible.length} eventos na agenda`;
+ if(!visible.length){
+  daysBox.innerHTML='<div class="empty">Nenhum evento neste filtro agora. Toque em “Todos” para ver a programação completa ou pergunte à SPH pelo WhatsApp.</div>';
+  return;
+ }
+ const groups=new Map();
+ visible.forEach(e=>{if(!groups.has(e.inicio))groups.set(e.inicio,[]);groups.get(e.inicio).push(e)});
+ daysBox.innerHTML=[...groups.entries()].map(([dia,items])=>`
+  <section class="agenda-day" aria-label="${esc(agendaDayLabel(dia))}">
+   <h3 class="agenda-day-title">${esc(agendaDayLabel(dia))}${dia===hoje?' <span class="agenda-badge hoje">Hoje</span>':''}</h3>
+   <div class="agenda-list">${items.map(e=>agendaCard(e,hoje)).join('')}</div>
+  </section>`).join('');
+ bindScroll();
+}
+
 /* --- Editor de conteúdos do cliente (demonstração em localStorage) --- */
 function contentCfg(){return db.settings.content||seed.settings.content}
 function validLogoUrl(u){try{const x=new URL(String(u||'').trim());return x.protocol==='https:'}catch{return false}}
@@ -1683,7 +1841,7 @@ function applyContent(){
    el.innerHTML=validLogoUrl(c.logoUrl)?`<img class="custom-logo" src="${esc(c.logoUrl)}" alt="Logo ${esc(c.brandName||'SPH')}">`:svg;
  });
  $$('.phone-logo,.voucher-logo').forEach(el=>{el.textContent=logoText;el.style.borderColor=accent});
- renderServices();renderRoutes();
+ renderServices();renderRoutes();renderAgenda();
 }
 function linesToItems(text,cols){
  return String(text||'').split('\n').map(l=>l.trim()).filter(Boolean).map(l=>{
