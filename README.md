@@ -118,7 +118,7 @@ Para abrir direto sem depender de CSS/JS/fotos relativos, use `~/workspace/your_
 
 ## Entrevistas e Live no YouTube
 
-A prévia inclui seção **Entrevistas** com cards demonstrativos e área **Live no YouTube** com player incorporável, próximo programa demonstrativo, botões externos para assistir/chat e formulário de sugestão de pauta ou entrevistado. No painel admin demonstrativo é possível salvar URL do canal, URL da live/vídeo, título e horário anunciado; os dados ficam no `localStorage` e botões/embed são atualizados quando a URL do YouTube é válida. Sugestões enviadas aparecem no admin. Sem URL configurada, os botões ficam demonstrativos/desativados e nenhum vídeo real é inventado.
+A prévia inclui seção **Entrevistas** com cards demonstrativos e área **Live no YouTube** com player incorporável, próximo programa demonstrativo, botões externos para assistir/chat e formulário de sugestão de pauta ou entrevistado. O canal oficial do cliente, **@sphturismo** (`https://youtube.com/@sphturismo`), já vem vinculado por padrão nos ícones sociais, Entrevistas, Ao Vivo, compartilhamento e painel admin. No painel é possível trocar a URL do canal e salvar URL específica de live/vídeo, título e horário anunciado; os dados ficam no `localStorage` e botões/embed são atualizados quando a URL específica é válida. Sem live/vídeo específico configurado, “Assistir no YouTube” e “Abrir canal” levam ao canal oficial, o chat fica desativado e nenhum vídeo real é inventado.
 
 ## Instagram na página inicial
 
@@ -130,7 +130,7 @@ Um feed personalizado, com layout próprio, quantidade maior de posts e mais con
 
 ## Redes sociais do cliente
 
-Ícones SVG acessíveis das redes sociais aparecem no topo (dentro do menu no mobile), na área de contato/orçamento e no rodapé, abrindo em nova aba com `rel="noopener noreferrer"`. Padrões: Instagram `https://www.instagram.com/sphtur/` e Facebook `https://facebook.com/sphturismo`. No painel admin é possível editar as URLs de Instagram, Facebook, YouTube e TikTok; cada ícone só é exibido quando a URL salva é válida para a respectiva plataforma. Os dados ficam no `localStorage` desta prévia.
+Ícones SVG acessíveis das redes sociais aparecem no topo (dentro do menu no mobile), na área de contato/orçamento e no rodapé, abrindo em nova aba com `rel="noopener noreferrer"`. Padrões: Instagram `https://www.instagram.com/sphtur/`, Facebook `https://facebook.com/sphturismo` e YouTube `https://youtube.com/@sphturismo`. No painel admin é possível editar as URLs de Instagram, Facebook, YouTube e TikTok; cada ícone só é exibido quando a URL salva é válida para a respectiva plataforma. Os dados ficam no `localStorage` desta prévia.
 
 ## WhatsApp
 
