@@ -146,3 +146,12 @@ Conversa bidirecional em tempo real dentro do próprio site, com respostas e his
 - **Miniplayer flutuante:** live configurada continua em janela flutuante ao sair da seção ou ao clicar em “Continuar assistindo”, com arrastar, minimizar/expandir, voltar e fechar. Entrevistas com URL configurada no admin abrem em miniplayer equivalente; sem URL, abrem placeholder demonstrativo. Sem URL válida de live, a seção mostra placeholder e não finge transmissão.
 - **Compartilhamento:** site, matérias, entrevistas/live, guias e restaurantes têm WhatsApp, Facebook, Telegram, X, LinkedIn, Pinterest, e-mail, copiar link e compartilhamento nativo quando disponível. Instagram copia legenda + link e abre o Instagram, pois não há link direto web equivalente.
 - **Mobile:** layout revisado para 360–430px, com menu claro, cards em uma coluna, botões grandes, formulários com fonte de 16px, imagens proporcionais, miniplayer sem cobrir o WhatsApp e sem rolagem horizontal intencional.
+
+## Área do cliente SPH — editor de conteúdos (demonstração)
+
+- Acesso pelo botão **Entrar** → conta de teste `admin@sph.local` / senha `sph123` (somente demonstração).
+- O **Painel do cliente SPH** permite editar: nome/slogan, logo (sigla ou URL https), cores, hero, sobre, avaliação/Cadastur/horário, seção aplicativo/PWA e instalação, serviços e roteiros com preço/duração, agenda/missas, títulos das entrevistas, rodapé/Cadastur.
+- No mesmo painel já ficam: WhatsApp, Instagram/Facebook/YouTube/TikTok, entrevistas/live, Jornal Turístico manual (além das notícias oficiais da Prefeitura), guias/restaurantes com aprovações e pedidos de clientes.
+- **Salvar:** alterações aplicadas na hora e guardadas no `localStorage` do navegador usado na demonstração.
+- **Exportar/Importar:** botões no topo do editor geram e leem `sph-tour-configuracoes.json` (configurações, matérias, cadastros e pedidos). **Restaurar padrão** volta as configurações originais mantendo cadastros, pedidos e matérias.
+- **Produção:** para editar de qualquer aparelho e sincronizar site, PWA e APK em tempo real é necessário backend com autenticação segura, permissões por usuário, banco de dados e API — o editor demonstrativo foi organizado para ligar nessa estrutura. Não usar a senha de teste em produção.
