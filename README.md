@@ -156,3 +156,8 @@ Conversa bidirecional em tempo real dentro do próprio site, com respostas e his
 - **Salvar:** alterações aplicadas na hora e guardadas no `localStorage` do navegador usado na demonstração.
 - **Exportar/Importar:** botões no topo do editor geram e leem `sph-tour-configuracoes.json` (configurações, matérias, cadastros e pedidos). **Restaurar padrão** volta as configurações originais mantendo cadastros, pedidos e matérias.
 - **Produção:** para editar de qualquer aparelho e sincronizar site, PWA e APK em tempo real é necessário backend com autenticação segura, permissões por usuário, banco de dados e API — o editor demonstrativo foi organizado para ligar nessa estrutura. Não usar a senha de teste em produção.
+
+## Revisão mobile e vídeo do cliente (16/12/2026)
+- Layout revisado para telas de 320–430px: cabeçalho em grade sem quebra do subtítulo, menu mobile rolável, hero com botões e selos empilhados, prévia do aplicativo sem cortes, formulários em uma coluna, filtros da Agenda/Jornal roláveis, cards em uma coluna e WhatsApp flutuante compacto sem cobrir o rodapé/CTAs ao rolar até o fim.
+- Todas as ocorrências da logo oficial usam a mesma imagem quadrada transparente, com `object-fit: contain`, sem distorção ou corte: cabeçalho, rodapé, aplicativo, celular, voucher, WhatsApp, login e painel.
+- Short público do cliente incorporado na seção Aplicativo em moldura vertical 9:16: “Aplicativo da SPH: conheça Poços de Caldas pelo celular” — https://www.youtube.com/shorts/R0YLrn9VZ30 — com link para o canal https://youtube.com/@sphturismo.
