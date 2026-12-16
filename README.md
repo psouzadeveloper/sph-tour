@@ -27,11 +27,11 @@ Dados incorporados ao hero, sobre, serviços, roteiros, FAQ, contato, rodapé e 
 - Instagram @sphtur e Facebook facebook.com/sphturismo.
 - Foto pública do site oficial `assets/cliente-grupo-sao-marcos.jpg`, de grupo em frente à Cristais São Marcos, usada na seção Sobre e na galeria com crédito “SPH Turismo e Arte” e registro de autorização segundo Patrick.
 - A imagem principal do site oficial retornou HTTP 404 na verificação de download e não foi incorporada.
-- A identidade visual foi atualizada a partir da análise do aplicativo público do cliente em https://sphturismo.com.br/app/: paleta preto, laranja queimado, verde WhatsApp e branco/off-white, títulos serifados e logo circular branca com borda laranja e “SPH” preto serifado, recriada em SVG/CSS nesta prévia, sem copiar código ou data URIs do cliente.
+- A identidade visual foi atualizada a partir da análise do aplicativo público do cliente em https://sphturismo.com.br/app/: paleta preto, laranja queimado, verde WhatsApp e branco/off-white, títulos serifados e logo oficial do cliente enviada por Patrick, convertida para PNG com fundo externo transparente (`assets/logo-sph-turismo-arte.png`) e versão quadrada de perfil (`assets/logo-sph-turismo-arte-perfil.png`), usada no cabeçalho, rodapé, aplicativo, login/admin, WhatsApp e favicon.
 - A seção **Aplicativo SPH** incorpora a experiência de PWA de receptivo ao mesmo site: instalação Android/iPhone, busca local com chips, roteiros em cards, orçamento de grupo que monta mensagem de WhatsApp, área de agências/parceiros, voucher demonstrativo, agenda cultural e de turismo/missas/Ao Vivo, prova social 4,8 no Google e guias Cadastur.
 - Prévia demonstrativa publicada em https://psouzadeveloper.github.io/sph-tour/ (repositório https://github.com/psouzadeveloper/sph-tour).
 
-Antes de produção, reconfirmar com o cliente preço, inclusões do city tour, horário, avaliação, contatos, logo em arquivo original e autorização final de uso das fotos.
+Antes de produção, reconfirmar com o cliente preço, inclusões do city tour, horário, avaliação, contatos, autorização final de uso das fotos.
 
 ## Como abrir
 
@@ -151,7 +151,7 @@ Conversa bidirecional em tempo real dentro do próprio site, com respostas e his
 ## Área do cliente SPH — editor de conteúdos (demonstração)
 
 - Acesso pelo botão **Entrar** → conta de teste `admin@sph.local` / senha `sph123` (somente demonstração).
-- O **Painel do cliente SPH** permite editar: nome/slogan, logo (sigla ou URL https), cores, hero, sobre, avaliação/Cadastur/horário, seção aplicativo/PWA e instalação, serviços e roteiros com preço/duração, eventos da Agenda (data, título, horário, local e selos gratuito/coberto/ingresso), agenda/missas, títulos das entrevistas, rodapé/Cadastur.
+- O **Painel do cliente SPH** permite editar: nome/slogan, logo (URL https opcional; vazio mantém a logo oficial), cores, hero, sobre, avaliação/Cadastur/horário, seção aplicativo/PWA e instalação, serviços e roteiros com preço/duração, eventos da Agenda (data, título, horário, local e selos gratuito/coberto/ingresso), agenda/missas, títulos das entrevistas, rodapé/Cadastur.
 - No mesmo painel já ficam: WhatsApp, Instagram/Facebook/YouTube/TikTok, entrevistas/live, Jornal Turístico manual (além das notícias oficiais da Prefeitura), guias/restaurantes com aprovações e pedidos de clientes.
 - **Salvar:** alterações aplicadas na hora e guardadas no `localStorage` do navegador usado na demonstração.
 - **Exportar/Importar:** botões no topo do editor geram e leem `sph-tour-configuracoes.json` (configurações, matérias, cadastros e pedidos). **Restaurar padrão** volta as configurações originais mantendo cadastros, pedidos e matérias.
