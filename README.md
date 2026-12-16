@@ -68,7 +68,7 @@ As credenciais também aparecem na tela de login como demonstração. Nunca usar
 - Guia/restaurante vê o status do próprio cadastro.
 - Dados persistem apenas no `localStorage` do navegador.
 
-Para reiniciar a demonstração, limpe os dados do site no navegador ou remova a chave `sph-tour-demo-v1` do `localStorage`.
+Para reiniciar a demonstração, limpe os dados do site no navegador ou remova a chave `sph-tour-v2` do `localStorage`.
 
 ## Fotos e créditos
 
