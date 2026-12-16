@@ -450,6 +450,11 @@ input[type=color]{min-height:50px;padding:6px;cursor:pointer}
   .voucher-logo{width:68px;height:68px}
 }
 
+/* Rodapé legal em letras pequenas */
+.footer-legal{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 24px;margin-top:42px;padding-top:18px;border-top:1px solid rgba(255,255,255,.16);color:#d8c9b8}
+.footer-legal small{font-size:.78rem;line-height:1.45}
+@media(max-width:760px){.footer-legal{flex-direction:column;gap:4px}}
+
 </style>
 </head>
 <body>
@@ -831,6 +836,10 @@ input[type=color]{min-height:50px;padding:6px;cursor:pointer}
       <li>Demais imagens redimensionadas e recortadas visualmente pelos cards para a prévia. Licenças Creative Commons conforme cada item.</li>
     </ul></div>
     <div><h3>Áreas</h3><button class="link-btn" id="footerLogin">Entrar</button><button class="link-btn" data-open-register="guia">Sou guia</button><button class="link-btn" data-open-register="restaurante">Sou restaurante</button><a class="link-btn" href="#app">Aplicativo SPH</a><a class="link-btn" href="#entrevistas">Entrevistas</a><a class="link-btn" href="#live">Live no YouTube</a><a class="link-btn" href="#instagram">Instagram</a></div>
+  </div>
+  <div class="container footer-legal">
+    <small>© 2026 SPH Turismo e Arte · Fabio Zanella, guia credenciado Cadastur. Todos os direitos reservados.</small>
+    <small>Site desenvolvido por Patrick Souza</small>
   </div>
 </footer>
 
